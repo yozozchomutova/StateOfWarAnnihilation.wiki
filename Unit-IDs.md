@@ -1,4 +1,4 @@
-*Example command **/cb <unit_id>** (+02-10-002-__AV)*
+*Example command **/cb <unit_id>** (+02-10-002-__AV)*\
 format: [unit_name] - [unit_id]
 
 Tonk 1    -   0_tonk1\

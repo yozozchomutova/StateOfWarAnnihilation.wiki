@@ -1,0 +1,1 @@
+Tables - Is list of ingame data that aren't really discoverable. They are often used for debugging or for commands.

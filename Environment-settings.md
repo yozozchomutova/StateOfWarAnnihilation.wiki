@@ -12,4 +12,15 @@ Environment settings allows you to change weather, time and whole nature behavio
 
 ![image](https://github.com/yozozchomutova/StateOfWarAnnihilation/assets/55143954/2d3d2b04-945e-49f0-9492-b4a9e74c699e)
 
-And for now, It's enough. Since It's really to use, I don't think it needs more explanation for now. Feel free to ask anytime.
+Weather types:
+=Sunny     - Flames stay more longer and deals even more damage. Solar panels produces even more energy.
+=Part.Sun  - Flames stay slighly longer and deals a bit more damage. Solar panels produces a bit more energy.
+=Cloudy    - No effect.
+=Fog       - Every unit/tower has less range. +Longarms have worse aiming.
+=Rain      - No flames.
+=Wind      - Winds produces more energy.
+=Snowing   - Units move slower.
+=Thunder   - Lighting will damage and probably set on fire anything it hits.
+=Storm     - Thunder + Rain combined.
+
+And for now early stages, It's enough. Since It's really to use, I don't think it needs more explanation for now. But surely feel free to ask anytime.
